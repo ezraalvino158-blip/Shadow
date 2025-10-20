@@ -1,0 +1,17 @@
+{
+    "image1": {
+        "data": "hwQQABAAAAAAAAAAAAAAAAAAAAAAAAAAAAD//w8AAAAA8P7//gAAAADv7+7v////AP/u//7+7v4g/+7u/u7v/yL//v/+7u8P0v/u7vvr7w/S/77/+7u//9L/u7v7+7v70r+/u7////8g/fv/+wAAAAAi//8PAAAAAAAiAAAAAAAAAAAAAAAAAA==",
+        "mimeType": "image/x-mkcd-f4",
+        "displayName": "myImage"
+    },
+    "image2": {
+        "data": "hwQQABAAAAAAAAAAAAAAAAAAAAAAAAAAAAD//w8AAAAA8Pz//AAAAADPz8zP////AP/MLfz8zPyg/8zM/MzP/6r/3C38qs8Pyv/MzPyqzw/K/8wt/MzP/8r/zMz8/Mz8ys/PzM////+g/Pz//AAAAACq//8PAAAAAACqAAAAAAAAAAAAAAAAAA==",
+        "mimeType": "image/x-mkcd-f4",
+        "displayName": "myImage0"
+    },
+    "*": {
+        "mimeType": "image/x-mkcd-f4",
+        "dataEncoding": "base64",
+        "namespace": "myImages"
+    }
+}
